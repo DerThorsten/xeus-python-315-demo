@@ -1,0 +1,7 @@
+{
+  "jupyter-lite-schema-version": 0,
+  "jupyter-config-data": {
+    "appName": "xeus-python on Python 3.15",
+    "disabledExtensions": ["@jupyterlite/application-extension:service-worker-manager"]
+  }
+}
